@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Start Up Advantage</title>
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-primary': '#4F46E5',      // Indigo 600
+              'brand-secondary': '#10B981',    // Emerald 500
+              'brand-background': '#F9FAFB',  // Gray 50 (Light Theme)
+              'brand-surface': '#FFFFFF',      // White (Light Theme)
+              'brand-text': '#1F2937',        // Gray 800 (Light Theme)
+              'brand-text-secondary': '#6B7280', // Gray 500 (Light Theme)
+              'brand-text-blue': '#3B82F6',    // Blue 500 (Light Theme)
+              'brand-green': '#4ADE80',
+              'brand-report-bg': '#E0F2FE',
+              'brand-report-text': '#1F2937',
+              'brand-report-heading': '#1E40AF',
+              'brand-beige': '#F5F5DC',
+              'brand-tab-2': '#FFEBCD',
+              'brand-tab-3': '#D2B48C',
+              'brand-gold': '#D4AF37',
+            },
+            fontSize: {
+              '24pt': '32px',
+            },
+          },
+        },
+      }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-brand-background text-brand-text">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
